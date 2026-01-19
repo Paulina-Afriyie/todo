@@ -1,0 +1,105 @@
+*{
+    margin: 0%;
+    box-sizing: border-box;
+    padding: 0%;
+}
+
+
+body {
+  background: #e5e9eb;
+  font-family: Arial, sans-serif;
+  
+}
+
+.todo-container {
+  max-width: 700px;
+  min-height: 400px;
+  width: 90%;
+  margin: 50px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+}
+
+h1 {
+  text-align: center;
+  color: #555;
+  margin: 12px;
+}
+
+.input-box {
+  display: flex;
+  margin-bottom: 25px;
+}
+
+.input-box input {
+  flex: 1;
+  padding: 10px;
+  font-size: 16px;
+}
+
+.input-box button {
+  padding: 10px 15px;
+  background: #4fa3c7;
+  border: none;
+  color: white;
+  font-size: 28px;
+  cursor: pointer;
+
+}
+
+
+
+.taskCount{
+  background-color: rgb(218, 230, 230);
+  padding: 12px;
+  border-radius: 5px;
+}
+
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px;
+  border-bottom: 1px solid #e6e4e4;
+}
+
+li.completed span {
+  text-decoration: line-through;
+  color: gray;
+}
+
+
+.task-left{
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+
+.icons button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  margin-left: 5px;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+}
+
+.footer button {
+  background: #1c8cc4;
+  border: none;
+  color: white;
+  padding: 5px 10px;
+  cursor: pointer;
+}
